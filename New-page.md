@@ -1,9 +1,5 @@
 `package com.acescripts.scripts.overloadaio.paint;
 
-/**
- * Created by Transporter on 18/11/2016 at 18:41.
- */
-
 import org.osbot.rs07.api.ui.Skill;
 import org.osbot.rs07.script.Script;
 
